@@ -1,0 +1,9 @@
+﻿Supuesto;Valor
+Tasa mensual del fondo de referencia;1,12 %
+Costo de fondo propio k (mensual);1,51 %
+Tasa de impago real;1,19 %
+Pérdida dado el impago (LGD);45 %
+Correlación con el factor común (ρ);0,15
+Nivel de confianza del ES;97,5 %
+Límite por deudora;10 %
+Límite por rubro;30 %

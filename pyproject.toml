@@ -1,0 +1,14 @@
+[project]
+name = "proyecto4-fip"
+version = "1.0.0"
+description = "Venta de cartera a fondos de inversión: qué vender y a qué precio"
+requires-python = ">=3.10,<3.13"
+# Versiones a fijar con las del Colab final (pip freeze) y luego `uv lock`
+dependencies = [
+    "pandas", "numpy", "scipy", "statsmodels", "scikit-learn", "lifelines",
+    "sqlalchemy", "pymysql", "pyarrow", "python-dotenv",
+    "streamlit", "plotly", "matplotlib", "jupyter", "nbconvert",
+]
+
+[tool.uv]
+package = false

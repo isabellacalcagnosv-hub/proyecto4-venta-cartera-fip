@@ -1,0 +1,16 @@
+# Credenciales: NUNCA se suben
+.env
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+
+# macOS
+.DS_Store
+
+# Nota: data/ SÍ se sube (repo privado, extracto local de respaldo según regla 6)
+
+# Archivos para borrar a mano
+_to_delete/
