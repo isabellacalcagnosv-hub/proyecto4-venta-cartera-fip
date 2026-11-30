@@ -1,4 +1,4 @@
-"""Punto de entrada único del proyecto (regla 6 de la pauta).
+"""Punto de entrada único del proyecto.
 
 Corre de punta a punta:
   1. Verifica/descarga el extracto local de datos (data/raw).

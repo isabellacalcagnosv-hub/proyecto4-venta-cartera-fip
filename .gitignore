@@ -10,7 +10,5 @@ __pycache__/
 # macOS
 .DS_Store
 
-# Nota: data/ SÍ se sube (repo privado, extracto local de respaldo según regla 6)
+# Nota: data/ SÍ se sube (repositorio privado, extracto local de respaldo)
 
-# Archivos para borrar a mano
-_to_delete/
